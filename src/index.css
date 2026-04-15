@@ -1,0 +1,72 @@
+:root {
+  --text: #dce9ff;
+  --text-soft: #9bb4df;
+  --text-h: #ffffff;
+  --bg: #070b17;
+  --panel: linear-gradient(180deg, rgba(13, 21, 41, 0.88), rgba(8, 13, 25, 0.92));
+  --border: rgba(82, 133, 218, 0.25);
+  --accent: #ff3247;
+  --accent-strong: #7eb0ff;
+  --shadow:
+    0 24px 70px rgba(0, 0, 0, 0.35),
+    0 10px 24px rgba(9, 18, 45, 0.25);
+  --sans: 'DM Sans', 'Segoe UI', sans-serif;
+  --heading: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --mono: 'Cascadia Code', Consolas, monospace;
+  font: 18px/1.5 var(--sans);
+  letter-spacing: 0.01em;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(255, 50, 71, 0.18), transparent 20%),
+    radial-gradient(circle at top right, rgba(46, 112, 255, 0.22), transparent 24%),
+    linear-gradient(180deg, #09101f 0%, #070b17 48%, #05070f 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  font-family: var(--sans);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading);
+  font-weight: 700;
+}
+
+p {
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}

@@ -1,0 +1,21 @@
+{
+  "users": [
+    {
+      "id": "4a4d7987-0eb7-474b-b25a-a04a8d757e55",
+      "name": "Ayush Patole",
+      "email": "patoleayush681@gmail.com",
+      "passwordHash": "$2b$10$mXCBy2kC1LC3OZ9wRXoFsuivU28ku66lyxukV1fH5a.oVywL9m2Ni",
+      "createdAt": "2026-04-15T11:43:32.257Z"
+    }
+  ],
+  "payments": [
+    {
+      "userId": "4a4d7987-0eb7-474b-b25a-a04a8d757e55",
+      "currentPlan": "Personal",
+      "billingCycle": "monthly",
+      "paymentMethod": "Not added",
+      "status": "inactive",
+      "lastUpdated": "2026-04-15T11:43:32.257Z"
+    }
+  ]
+}
